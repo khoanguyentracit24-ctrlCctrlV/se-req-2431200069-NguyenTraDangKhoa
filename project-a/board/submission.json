@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:24:54.056Z",
+  "savedAt": "2026-11-28T07:29:59.450Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -32,6 +32,16 @@
       "id": "5946a1cf-a631-49af-bd6a-c40f221a72b7",
       "title": "US002 (Student)",
       "description": "User Story: As a Student, I want to get a warning when I pick a class that starts at 8:00 AM, so that I don't accidentally sign up for early classes I might oversleep for.\n\nAcceptance Criteria:\n - Pass: When a student selects a class starting at 8:00 AM, a visible warning pops up before they confirm it.\n - Pass: The student can still choose to add the class if they dismiss the warning.\n - Fail: The student adds an 8:00 AM class and no warning is shown.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "8fdf25d6-77d7-4a05-9b9d-8dc4105136ec",
+      "title": "US003 (Student)",
+      "description": "US003 (Student)\nAs a Student, I want the app to check my prerequisites automatically, so that I don't pick classes I can't take.\n - Pass: Missing prerequisites block the class and show what is needed.\n- Fail: A student adds a class without meeting its prerequisites.",
       "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
       "status": "todo",
       "type": "User Story",
