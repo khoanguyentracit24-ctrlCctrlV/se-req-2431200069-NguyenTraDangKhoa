@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:13:38.649Z",
+  "savedAt": "2026-11-28T06:26:03.434Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"The system needs to stop them from even asking\" in Interview with Head of Advising. It says what the advisor wants to happen, but not how the app should actually do it. It isnt clear whether the app should hide classes a student cant take, grey them out with a note explaining whats missing, or show an error message when they try to click them.",
-    "ambiguity2": "",
+    "ambiguity2": "\"Ugly\" in Focus Group (Freshmen). \"Ugly\" is just a personal opinion and means different things to different people. It doesn't explain what the design or layout should actually look like, so developers won't know what to build and testers won't have a clear way to check if the problem is fixed.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
