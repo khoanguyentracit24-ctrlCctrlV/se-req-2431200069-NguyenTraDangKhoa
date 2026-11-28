@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:57:30.553Z",
+  "savedAt": "2026-11-28T07:58:36.961Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -52,6 +52,16 @@
       "id": "34fec013-1048-4d7d-ad8f-3a1484ddec3d",
       "title": "US004 (Chef)",
       "description": "As a Chef, I want to mark items as \"Sold Out\" right away, so that students stop ordering food we ran out of.\n - Pass: Marking an item \"Sold Out\" stops students from adding it to their cart.\n - Fail: Students can still order an item after it is marked \"Sold Out\".",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "b032c542-858d-4819-92f9-693dca555c27",
+      "title": "US005 (Cafeteria Manager/ Administrator)",
+      "description": "As a Cafeteria Manager, I want mobile orders to show up on a kitchen screen, so that staff can start cooking right away.\n - Pass: New mobile orders appear automatically on the kitchen display.\n - Fail: A student places an order and it doesn't show up on the screen.",
       "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
       "status": "todo",
       "type": "User Story",
