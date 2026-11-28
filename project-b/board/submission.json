@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:58:52.328Z",
+  "savedAt": "2026-11-28T07:00:38.817Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "\"Only people with a valid '.edu' email address can create an account.\" (Student Union President). It doesnt say if any .edu email is allowed (like students from other schools) or only emails from this specific university. It also doesnt explain how the app should check that the email is real (like sending a verification code).",
     "ambiguity2": "\"I want to be able to auction items, not just set a fixed price.\" (Senior Student). It doesnt give any rules for how auctions should work. It is unclear how long an auction should last, if there is a minimum bid amount, or what happens if the winning bidder never pays or shows up.",
-    "conflictSolution": "",
+    "conflictSolution": "University Legal Team vs Student Union President: The Legal Team says the app cannot process payments or handle any money, so students must pay each other directly using cash or Venmo. However, the Student Union President wants to take a 2% fee from every sale to fund student clubs.\n\nProposed Solution: Follow the Legal Team's rule and keep all payments directly between students (cash or Venmo), with no 2% sales fee in the app. To still raise money for student clubs, the Student Union can sell banner ad space in the app to local campus businesses or link to an official university donation page.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
