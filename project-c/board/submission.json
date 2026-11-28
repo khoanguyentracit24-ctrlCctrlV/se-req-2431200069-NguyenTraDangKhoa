@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:07:30.257Z",
+  "groups": [
+    {
+      "id": "e2f82893-6641-4814-981b-5bf516afdf50",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "329fc778-28ce-4b58-bcbe-dd4528860394",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "\"I need to be able to mark an item as 'Sold Out' instantly.\" (Chef). \"Instantly\" is not a clear number. It doesnt say if the menu needs to update in 1 second, 5 seconds, or 30 seconds. It also doesnt explain what should happen if a student already has that item in their cart when it sells out.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
