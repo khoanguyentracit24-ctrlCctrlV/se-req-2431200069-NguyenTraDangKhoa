@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:10:47.840Z",
+  "savedAt": "2026-11-28T07:11:54.448Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -22,8 +22,8 @@
     "ambiguity1": "\"I need to be able to mark an item as 'Sold Out' instantly.\" (Chef). \"Instantly\" is not a clear number. It doesnt say if the menu needs to update in 1 second, 5 seconds, or 30 seconds. It also doesnt explain what should happen if a student already has that item in their cart when it sells out.",
     "ambiguity2": "\"We need to reduce the queue.\" (Cafeteria Manager). It doesnt give a clear target to measure success. Right now the line is 20 minutes long, so it isnt clear if cutting it to 15 minutes is enough, or if the goal is to get it down to 5 minutes.",
     "conflictSolution": "Chef vs IT Infrastructure Team: The Chef needs to mark items as \"Sold Out\" right away so students stop ordering them. However, the IT Team says the cafeteria basement has bad Wi-Fi and the kitchen screen may be offline for up to 10 minutes. If the kitchen is offline, the Chef's \"Sold Out\" update cannot reach students' phones immediately.\n\nProposed Solution: Give the kitchen two ways to prevent overselling when Wi-Fi drops:\n - Automatic Stock Limits: Before lunch starts, the Chef enters how many portions of each dish are available (for example, 30 vegan wraps). The app counts down automatically and marks the item \"Sold Out\" once it hits zero, even if the kitchen screen is offline.\n - Cellular Backup: Let the Chef use a mobile version of the kitchen controls on a phone or tablet with cellular data (4G/5G) to mark items as \"Sold Out\" if the basement Wi-Fi goes down.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Reliability (Offline Support): The kitchen display screen must keep running offline for at least 10 minutes without crashing if the Wi-Fi cuts out, and automatically sync orders once the connection returns.",
+    "nfr2": "Performance (Real-Time Updates): When the Chef marks an item as \"Sold Out\" (while connected), the menu on students' phones must update within a few seconds so no one orders unavailable food.",
+    "nfr3": "Usability (Allergy Safety): The allergy filter must be easy to turn on and completely hide restricted items (like peanut butter cookies) from the screen so students with allergies can order safely without stress"
   }
 }
