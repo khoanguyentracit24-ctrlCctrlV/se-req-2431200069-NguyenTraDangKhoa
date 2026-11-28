@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:32:01.728Z",
+  "savedAt": "2026-11-28T07:33:43.880Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -52,6 +52,16 @@
       "id": "c0e58304-fb60-49d2-8bab-cb7c7f05751a",
       "title": "US004 (Academic Advisor/ Administrator)",
       "description": "As an Academic Advisor, I want to manually override a prerequisite block, so that students with special permission can enroll.\n - Pass: An advisor unlocks a blocked class and the student can add it.\n - Fail: A student overrides it themselves, or the override doesn't work.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "9269826e-10c4-4dc5-a93f-753d7cb8896e",
+      "title": "US005 (IT Security Officer/ Administrator)",
+      "description": "As an IT Security Officer, I want every manual override to be logged automatically, so that we have an audit record.\n - Pass: Each override saves the advisor ID, student ID, class, and time.\n - Fail: An override happens without creating a log entry.",
       "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
       "status": "todo",
       "type": "User Story",
