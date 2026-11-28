@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:58:36.961Z",
+  "savedAt": "2026-11-28T07:59:22.504Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -65,6 +65,36 @@
       "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "856a9eb6-3c0a-4257-ae0b-c4a9cc773959",
+      "title": "NFR Epic 1: Reliability (Offline Support): The kitchen display screen must keep ru",
+      "description": "Reliability (Offline Support): The kitchen display screen must keep running offline for at least 10 minutes without crashing if the Wi-Fi cuts out, and automatically sync orders once the connection returns.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "2d53cf58-6a37-4a9f-8dc2-0138d7bf9099",
+      "title": "NFR Epic 2: Performance (Real-Time Updates): When the Chef marks an item as \"Sold ",
+      "description": "Performance (Real-Time Updates): When the Chef marks an item as \"Sold Out\" (while connected), the menu on students' phones must update within a few seconds so no one orders unavailable food.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "ef73eda3-cec5-43c4-ba54-f840c97d7044",
+      "title": "NFR Epic 3: Usability (Allergy Safety): The allergy filter must be easy to turn on",
+      "description": "Usability (Allergy Safety): The allergy filter must be easy to turn on and completely hide restricted items (like peanut butter cookies) from the screen so students with allergies can order safely without stress",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
