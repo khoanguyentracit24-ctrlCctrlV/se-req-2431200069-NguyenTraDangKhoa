@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:03:16.536Z",
+  "savedAt": "2026-11-28T07:40:44.721Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "05c86528-ac26-4bd2-aade-8bc1a9b6098e",
+      "title": "US001 (Student)",
+      "description": "As a Student, I want to sign up with my .edu email, so that only campus students can use the app.\n - Pass: A valid .edu email can create an account.\n - Fail: A non-.edu email (like Gmail) is allowed to sign up.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"Only people with a valid '.edu' email address can create an account.\" (Student Union President). It doesnt say if any .edu email is allowed (like students from other schools) or only emails from this specific university. It also doesnt explain how the app should check that the email is real (like sending a verification code).",
     "ambiguity2": "\"I want to be able to auction items, not just set a fixed price.\" (Senior Student). It doesnt give any rules for how auctions should work. It is unclear how long an auction should last, if there is a minimum bid amount, or what happens if the winning bidder never pays or shows up.",
