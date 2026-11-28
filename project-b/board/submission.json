@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:48:37.456Z",
+  "savedAt": "2026-11-28T07:50:02.064Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -52,6 +52,16 @@
       "id": "df21cb85-c339-448c-8541-baddf6d4a712",
       "title": "US004 (Student)",
       "description": "As a Student, I want to pick a Safe Exchange Zone before chatting, so that we agree on a safe meetup spot.\n - Pass: Chat stays locked until a Safe Exchange Zone is chosen.\n - Fail: Users can chat without picking a safe zone first.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "d5a0409a-1ad1-4157-be67-c037ff69106b",
+      "title": "US005 (Campus Police Officer/ Administrator)",
+      "description": "As a Campus Police Officer, I want to manage the list of Safe Exchange Zones, so that meetup spots stay safe and updated.\n - Pass: Staff can add, edit, or remove safe zones on the list.\n - Fail: Students can edit the list, or staff changes don't save.",
       "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
       "status": "todo",
       "type": "User Story",
