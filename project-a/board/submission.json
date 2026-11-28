@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:26:03.434Z",
+  "savedAt": "2026-11-28T06:37:16.376Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "\"The system needs to stop them from even asking\" in Interview with Head of Advising. It says what the advisor wants to happen, but not how the app should actually do it. It isnt clear whether the app should hide classes a student cant take, grey them out with a note explaining whats missing, or show an error message when they try to click them.",
     "ambiguity2": "\"Ugly\" in Focus Group (Freshmen). \"Ugly\" is just a personal opinion and means different things to different people. It doesn't explain what the design or layout should actually look like, so developers won't know what to build and testers won't have a clear way to check if the problem is fixed.",
-    "conflictSolution": "",
+    "conflictSolution": "Stakeholder Conflict: The Registrar wants the app to check live seat counts and stop students from adding full classes. However, the Head of Advising wants students to plan 4 years ahead, even though future classes don't have seat counts yet.\n\nSolution: Use two different modes in the roadmap depending on the semester:\n - Current Semester: For the semester students are signing up for right now, the app checks the live database and blocks them from adding full classes.\n - Future Semesters: For future years, the app skips seat checks and only checks prerequisites, graduation rules, and when classes are usually offered. Once a future semester opens for sign-ups, it switches to Live Mode and asks the student to pick an open class.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
