@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:46:21.105Z",
+  "savedAt": "2026-11-28T07:20:57.515Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "973fde2f-aae0-4e05-95c0-a48b4f48a553",
+      "title": "US001 (Student)",
+      "description": "User Story: As a Student, I want to drag and drop classes into a weekly calendar, so that I can easily see if my classes fit together without time conflicts.\n\nAcceptance Criteria:\n - Pass: A student can drag a class from the catalog and drop it onto the calendar, and it appears in the correct time slot.\n - Pass: If two classes overlap in time, the app shows a clear conflict warning.\n - Fail: Dragging a class does nothing, or overlapping classes are added without any warning.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"The system needs to stop them from even asking\" in Interview with Head of Advising. It says what the advisor wants to happen, but not how the app should actually do it. It isnt clear whether the app should hide classes a student cant take, grey them out with a note explaining whats missing, or show an error message when they try to click them.",
     "ambiguity2": "\"Ugly\" in Focus Group (Freshmen). \"Ugly\" is just a personal opinion and means different things to different people. It doesn't explain what the design or layout should actually look like, so developers won't know what to build and testers won't have a clear way to check if the problem is fixed.",
