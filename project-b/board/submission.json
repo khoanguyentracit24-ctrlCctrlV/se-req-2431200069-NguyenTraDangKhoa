@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:56:04.753Z",
+  "savedAt": "2026-11-28T06:58:52.328Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"Only people with a valid '.edu' email address can create an account.\" (Student Union President). It doesnt say if any .edu email is allowed (like students from other schools) or only emails from this specific university. It also doesnt explain how the app should check that the email is real (like sending a verification code).",
-    "ambiguity2": "",
+    "ambiguity2": "\"I want to be able to auction items, not just set a fixed price.\" (Senior Student). It doesnt give any rules for how auctions should work. It is unclear how long an auction should last, if there is a minimum bid amount, or what happens if the winning bidder never pays or shows up.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
