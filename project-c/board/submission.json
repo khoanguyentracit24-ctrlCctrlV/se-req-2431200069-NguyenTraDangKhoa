@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:11:54.448Z",
+  "savedAt": "2026-11-28T07:54:48.897Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "25178cb4-57be-477b-ba75-77740fd63bb4",
+      "title": "US001 (Student)",
+      "description": "As a Student, I want to order lunch on my phone, so that I can skip the 20-minute cafeteria line.\n - Pass: A student places a mobile order and gets a confirmation number.\n - Fail: The order fails to submit or gives no confirmation.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "\"I need to be able to mark an item as 'Sold Out' instantly.\" (Chef). \"Instantly\" is not a clear number. It doesnt say if the menu needs to update in 1 second, 5 seconds, or 30 seconds. It also doesnt explain what should happen if a student already has that item in their cart when it sells out.",
     "ambiguity2": "\"We need to reduce the queue.\" (Cafeteria Manager). It doesnt give a clear target to measure success. Right now the line is 20 minutes long, so it isnt clear if cutting it to 15 minutes is enough, or if the goal is to get it down to 5 minutes.",
