@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:47:46.921Z",
+  "savedAt": "2026-11-28T07:48:37.456Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -42,6 +42,16 @@
       "id": "faf12ba9-9c85-40a5-8312-891d75545734",
       "title": "US003 (Student)",
       "description": "As a Student, I want to auction my items, so that buyers can bid instead of only paying a fixed price.\n - Pass: Sellers can post an auction and buyers can place higher bids.\n - Fail: Only fixed prices work, or lower bids are accepted.",
+      "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "df21cb85-c339-448c-8541-baddf6d4a712",
+      "title": "US004 (Student)",
+      "description": "As a Student, I want to pick a Safe Exchange Zone before chatting, so that we agree on a safe meetup spot.\n - Pass: Chat stays locked until a Safe Exchange Zone is chosen.\n - Fail: Users can chat without picking a safe zone first.",
       "groupId": "1a11f69f-c905-4f52-a058-af7237eccc71",
       "status": "todo",
       "type": "User Story",
