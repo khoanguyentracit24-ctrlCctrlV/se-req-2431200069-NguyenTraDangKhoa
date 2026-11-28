@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:07:30.257Z",
+  "savedAt": "2026-11-28T07:09:07.168Z",
   "groups": [
     {
       "id": "e2f82893-6641-4814-981b-5bf516afdf50",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "\"I need to be able to mark an item as 'Sold Out' instantly.\" (Chef). \"Instantly\" is not a clear number. It doesnt say if the menu needs to update in 1 second, 5 seconds, or 30 seconds. It also doesnt explain what should happen if a student already has that item in their cart when it sells out.",
-    "ambiguity2": "",
+    "ambiguity2": "\"We need to reduce the queue.\" (Cafeteria Manager). It doesnt give a clear target to measure success. Right now the line is 20 minutes long, so it isnt clear if cutting it to 15 minutes is enough, or if the goal is to get it down to 5 minutes.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
